@@ -47,6 +47,9 @@
   :custom
   (eldoc-echo-area-use-multiline-p . t)
   (eglot-extend-to-xref . t)
+  (eglot-code-action-indications . nil)
+  (eglot-ignored-server-capabilities
+   . '(:semanticTokensProvider))
   :hook (prog-mode-hook . eglot-ensure)
   :bind ((:eglot-mode-map
           :package eglot
